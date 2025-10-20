@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>我的時尚首頁</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #fbc2eb, #a6c1ee);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      color: #333;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.85);
+      border-radius: 20px;
+      padding: 30px;
+      text-align: center;
+      width: 90%;
+      max-width: 400px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+      animation: fadeIn 1.2s ease-in-out;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .profile-img {
+      width: 100px;
+      height: 100px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid #fff;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+      margin-bottom: 15px;
+    }
+
+    h1 {
+      font-size: 1.8rem;
+      margin-bottom: 10px;
+      color: #444;
+    }
+
+    p {
+      font-size: 0.95rem;
+      margin-bottom: 20px;
+      color: #666;
+    }
+
+    .links a {
+      display: block;
+      background: linear-gradient(135deg, #a18cd1, #fbc2eb);
+      color: white;
+      text-decoration: none;
+      padding: 12px 0;
+      margin: 10px 0;
+      border-radius: 30px;
+      font-weight: 600;
+      transition: all 0.3s ease;
+    }
+
+    .links a:hover {
+      transform: scale(1.05);
+      box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    }
+
+    footer {
+      margin-top: 20px;
+      font-size: 0.8rem;
+      color: #777;
+    }
+
+    @media (max-width: 480px) {
+      h1 { font-size: 1.5rem; }
+      p { font-size: 0.9rem; }
+      .card { padding: 25px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <img src="https://i.imgur.com/yourprofile.jpg" alt="Profile" class="profile-img">
+    <h1>你的名字</h1>
+    <p>🎀 高三學生 | 💄 熱愛美妝與時尚 | 🌸</p>
+
+    <div class="links">
+      <a href="https://github.com/你的帳號" target="_blank">GitHub</a>
+      <a href="mailto:你的信箱">Email</a>
+      <a href="https://www.linkedin.com/in/你的連結" target="_blank">LinkedIn</a>
+      <a href="https://www.instagram.com/你的IG" target="_blank">Instagram</a>
+    </div>
+
+    <footer>
+      © 2025 你的名字 | Made with 💖
+    </footer>
+  </div>
+</body>
+</html>
